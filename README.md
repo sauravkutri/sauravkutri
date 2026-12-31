@@ -109,7 +109,7 @@ Developing an intelligent platform to simplify floor-plan creation, quantity est
 ## 🤝 Connect With Me
 
 - **LinkedIn:** [Saurav Suman](https://www.linkedin.com/in/sauravnitr)
-- **GitHub:** [Explore My Projects](https://github.com/your-github-username)
+- **GitHub:** [Explore My Projects](https://github.com/sauravkutri)
 
 ---
 

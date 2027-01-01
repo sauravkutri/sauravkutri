@@ -5,10 +5,15 @@
 
 <p align="center">
   <a href="https://sauravsdbuilds.vercel.app/">
-    <img src="./saurav-builds-logo.png"
-         alt="Saurav Builds PRO"
-         width="260">
+    <img src="./saurav-builds-logo-animation.gif"
+         alt="Saurav Builds PRO Animated Logo"
+         width="420">
   </a>
+</p>
+
+<p align="center">
+  <b>Saurav Builds PRO</b><br>
+  AI-Powered Floor Plan Designer & Construction Cost Estimator
 </p>
 
 <h3 align="center">Saurav Builds PRO</h3>

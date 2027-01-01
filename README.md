@@ -1,8 +1,4 @@
 
-<!-- ================= FEATURED PROJECT ================= -->
-
-<h2 align="center">🚀 Featured Engineering Innovation</h2>
-
 <p align="center">
   <a href="https://sauravsdbuilds.vercel.app/">
     <img src="./saurav-builds-logo-animation.gif"
